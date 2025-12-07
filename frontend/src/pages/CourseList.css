@@ -1,0 +1,43 @@
+.course-list-page {
+  min-height: calc(100vh - 80px);
+  padding: 2rem;
+}
+
+.course-list-page h1 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #111;
+}
+
+.filters {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 200px;
+  padding: 0.75rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.filter-select {
+  padding: 0.75rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 6px;
+  font-size: 1rem;
+  background: white;
+  cursor: pointer;
+}
+
+.no-courses {
+  text-align: center;
+  padding: 4rem;
+  color: #6b7280;
+  font-size: 1.25rem;
+}
+
